@@ -1,7 +1,6 @@
 #lang info
 
-;; Collection-level info: `raco setup` discovers documentation only from the
-;; `scribblings` field of a collection's own info.rkt; for `collection 'multi`
+;; Collection-level info: the manual lives in the separate `quaternion-doc` collection,
+;; whose own info.rkt registers it with `raco setup`.
 ;; packages a package-root declaration is never consulted when rendering.
 (define collection "quaternion")
-(define scribblings '(("scribblings/quaternion.scrbl" ())))
