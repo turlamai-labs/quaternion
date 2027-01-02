@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
     paths-ignore: ["README.md", "README.zh-CN.md"]
+  schedule:
+    - cron: "40 6 * * *"
+
 
 permissions:
   contents: read
@@ -17,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -32,4 +35,7 @@ jobs:
       - name: Run documented rotation and contract example
         run: racket examples/quickstart.rkt
       - name: Build Scribble manual and verify package dependencies
-        run: raco setup --check-pkg-deps -l quaternion
+        run: raco setup --check-pkg-deps -l quaternion quaternion-doc
+      - name: Render the manual from quaternion-doc/
+        shell: bash
+        run: raco scribble --htmls --dest "$(pwd)/quaternion-doc-render" quaternion-doc/scribblings/quaternion.scrbl

@@ -72,7 +72,7 @@ $ raco pkg install --auto --name quaternion https://github.com/turlamai-labs/qua
 
 ## Development
 
-The [Scribble API manual](quaternion/scribblings/quaternion.scrbl) is the
+The [Scribble API manual](quaternion-doc/scribblings/quaternion.scrbl) is the
 normative reference for contracts, axis-angle/Euler conventions, matrices and
 interpolation. `flvector` comes from `racket/flonum` (not
 `racket/base`), so the import above is necessary when copying the example.

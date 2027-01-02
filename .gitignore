@@ -4,3 +4,4 @@ doc/
 
 # OS noise
 .DS_Store
+/quaternion-doc/doc/

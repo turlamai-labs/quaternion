@@ -5,7 +5,7 @@
 ;; This module is the public API. Every export is guarded by a contract;
 ;; functions whose mathematics require unit quaternions enforce that
 ;; precondition via `unit-quaternion/c`. See
-;; quaternion/scribblings/quaternion.scrbl for the full documentation.
+;; quaternion-doc/scribblings/quaternion.scrbl for the full documentation.
 
 (require racket/contract
          "private/core.rkt"
