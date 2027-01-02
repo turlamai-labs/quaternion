@@ -47,7 +47,7 @@ $ raco pkg install --auto --name quaternion https://github.com/turlamai-labs/qua
 
 ## 开发
 
-[权威 Scribble API 手册](quaternion/scribblings/quaternion.scrbl)定义函数契约、
+[权威 Scribble API 手册](quaternion-doc/scribblings/quaternion.scrbl)定义函数契约、
 轴角/欧拉角约定、矩阵和插值行为。注意 `flvector` 属于
 `racket/flonum`，并非 `racket/base`；复制示例时必须引入该模块。
 [可执行入门示例](examples/quickstart.rkt)会以浮点容差验证 90° 旋转，

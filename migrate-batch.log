@@ -1,0 +1,32 @@
+warning: in the working copy of 'quaternion-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+quaternion: installOk=True setupErr=none test=27 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'obd2-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+obd2: installOk=True setupErr=none test=17 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'ooxml-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+ooxml: installOk=False setupErr=none test=  system error: no such file or directory; rkt_err=3 render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'isotp-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+isotp: installOk=True setupErr=none test=46 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'pcd-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+pcd: installOk=True setupErr=none test= render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'ihex-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+ihex: installOk=True setupErr=none test=18 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'lzf-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+lzf: installOk=True setupErr=none test=  system error: 系统找不到指定的文件。; win_err=2 render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'lin-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+lin: installOk=True setupErr=none test=26 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'cdp-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+cdp: installOk=False setupErr=none test=  system error: no such file or directory; rkt_err=3 render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'dbc-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+dbc: installOk=True setupErr=none test=14 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'pcap-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+pcap: installOk=True setupErr=none test=134 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'crc-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+crc: installOk=True setupErr=none test=15 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'tiff-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+tiff: installOk=True setupErr=none test=tiff: libtiff (TIFFReadDirectory): Failed to read directory at offset %llu  [printf-style arguments are not interpolated] ; 9 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'flatbuffers-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+flatbuffers: installOk=True setupErr=none test=9 tests passed render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'nanoarrow-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+nanoarrow: installOk=False setupErr=none test= render=True docFiles=10 oldDocDir=False leftovers=
+warning: in the working copy of 'onnxruntime-doc/info.rkt', LF will be replaced by CRLF the next time Git touches it
+onnxruntime: installOk=True setupErr=none test= render=True docFiles=10 oldDocDir=False leftovers=
